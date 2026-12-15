@@ -1,0 +1,37 @@
+
+
+/*nav flex*/
+nav {
+    display: flex;
+    height: auto;
+}
+
+/*nav image settings*/
+#nav-image {
+    display: flex;
+    width: 5rem;
+    justify-content: right;
+}
+
+/*list items settings*/
+nav ul {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin: 0;
+    width: 100%;
+    gap: 2rem;
+    padding: 0;
+
+}
+
+/*remove list style*/
+nav ul li {
+    list-style: none;
+}
+
+/*remove link decoration*/
+nav ul li a{
+    text-decoration: none;
+
+}
