@@ -1,5 +1,6 @@
 body {
-
-
+    margin: 0;
+    background: #4A0D67;
+    background: linear-gradient(90deg,rgba(74, 13, 103, 1) 0%, rgba(71, 49, 152, 1) 52%, rgba(74, 13, 103, 1) 100%);
 }
 
